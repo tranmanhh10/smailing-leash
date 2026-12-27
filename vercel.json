@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node build.mjs && node -e \"import('node:fs').then(fs=>fs.mkdirSync('public',{recursive:true}))\"",
+  "buildCommand": "node build.mjs && node -e \"import('node:fs').then(fs=>{fs.mkdirSync('public',{recursive:true});fs.writeFileSync('public/.keep','')})\"",
   "outputDirectory": "public",
   "rewrites": [
     {
