@@ -1,0 +1,10 @@
+{
+  "buildCommand": "node build.mjs && node -e \"import('node:fs').then(fs=>fs.mkdirSync('public',{recursive:true}))\"",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
+  ]
+}
